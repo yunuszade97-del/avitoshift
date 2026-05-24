@@ -1,0 +1,12 @@
+.env
+data/*.db
+data/*.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+traffic/accounts/*.session
+
+# OS files
+.DS_Store
+Thumbs.db
